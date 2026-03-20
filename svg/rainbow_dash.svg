@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <title>Rainbow Dash</title>
+  <!-- Mane back -->
+  <path d="M110,40 Q130,20 150,50 L140,80 Z" fill="#FF0000" stroke="black" stroke-width="1"/>
+  <!-- Tail -->
+  <path d="M40,120 Q10,140 30,170 Q50,150 50,120 Z" fill="#00FF00" stroke="black" stroke-width="1"/>
+  <!-- Body -->
+  <path d="M60,120 Q60,60 120,60 Q160,60 160,110 Q160,150 130,150 L130,180 L110,180 L110,150 L90,150 L90,180 L70,180 L70,150 Q60,150 60,120 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
+  <!-- Head -->
+  <path d="M120,60 Q120,20 160,20 Q200,20 190,70 Q180,100 150,90 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
+  <!-- Ear -->
+  <path d="M130,30 L140,10 L155,25 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
+  <!-- Mane front -->
+  <path d="M160,20 Q180,20 190,50 Q170,40 160,60 Z" fill="#FFFF00" stroke="black" stroke-width="1"/>
+  <!-- Eye -->
+  <ellipse cx="170" cy="55" rx="8" ry="12" fill="white" stroke="black" stroke-width="1"/>
+  <ellipse cx="172" cy="55" rx="4" ry="7" fill="#ED1C24" />
+  <!-- Cutie Mark -->
+  <path d="M85,110 Q90,100 95,110 T105,110" fill="white" stroke="black" stroke-width="0.5"/>
+</svg>
