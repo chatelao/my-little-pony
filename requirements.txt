@@ -1,0 +1,5 @@
+# Required packages
+playwright
+
+# Note: After installing playwright, you must also install the browser binaries:
+# playwright install chromium

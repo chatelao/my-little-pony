@@ -6,9 +6,9 @@
 
 ## 2. Vektorisierung (SVG)
 Alle Ponies in der klassischen seitlichen Ausrichtung.
-- [ ] 1. Twilight Sparkle
-- [ ] 2. Rainbow Dash
-- [ ] 3. Pinkie Pie
+- [x] 1. Twilight Sparkle
+- [x] 2. Rainbow Dash
+- [x] 3. Pinkie Pie
 - [ ] 4. Rarity
 - [ ] 5. Applejack
 - [ ] 6. Fluttershy
