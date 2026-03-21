@@ -51,7 +51,7 @@ def make_zahlen(svg_content, color_map):
 
     return ET.tostring(root, encoding='unicode')
 
-async def generate_all_pdfs(browser, name, content, color_map):
+async def generate_assets_for_svg(browser, name, content, color_map):
     page = await browser.new_page()
 
     versions = [
@@ -62,9 +62,22 @@ async def generate_all_pdfs(browser, name, content, color_map):
 
     for svg_data, folder in versions:
         await page.set_content(svg_data)
-        output_path = f'pdf/{folder}/{name}.pdf'
-        os.makedirs(os.path.dirname(output_path), exist_ok=True)
-        await page.pdf(path=output_path, format="A4", print_background=True)
+
+        # Generate PDF
+        pdf_path = f'pdf/{folder}/{name}.pdf'
+        os.makedirs(os.path.dirname(pdf_path), exist_ok=True)
+        await page.pdf(path=pdf_path, format="A4", print_background=True)
+
+        # Generate PNG
+        png_path = f'png/{folder}/{name}.png'
+        os.makedirs(os.path.dirname(png_path), exist_ok=True)
+
+        # To get a high resolution PNG, we can set the viewport or scale the SVG
+        # Here we scale the SVG via CSS for the screenshot
+        await page.add_style_tag(content="svg { width: 1000px; height: 1000px; }")
+        svg_element = await page.query_selector("svg")
+        if svg_element:
+            await svg_element.screenshot(path=png_path, omit_background=True)
 
     await page.close()
 
@@ -85,11 +98,11 @@ async def main():
                     content = f.read()
 
                 color_map = get_color_map(content)
-                tasks.append(generate_all_pdfs(browser, name, content, color_map))
+                tasks.append(generate_assets_for_svg(browser, name, content, color_map))
 
         if tasks:
             await asyncio.gather(*tasks)
-            print(f"Generated PDFs for {len(tasks)} SVGs.")
+            print(f"Generated assets (PDF & PNG) for {len(tasks)} SVGs.")
 
         await browser.close()
 
