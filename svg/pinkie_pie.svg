@@ -1,42 +1,44 @@
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <title>Pinkie Pie</title>
   <!-- Mane back -->
-  <path d="M100,60 C80,40 100,10 130,20 C150,10 180,30 170,60 C180,80 160,110 140,100 C130,110 110,100 100,80 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
+  <path d="M100,60 C80,40 100,10 130,20 C150,10 180,30 170,60 C185,80 165,115 140,105 C130,120 100,110 90,85 C80,75 90,70 100,60 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
   <!-- Tail -->
-  <path d="M60,130 C40,120 20,130 20,150 C20,180 50,190 70,180 C90,190 110,170 100,140 C110,120 90,100 70,110 C60,100 40,110 60,130 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
-  <!-- Body -->
-  <path d="M70,130 C60,130 50,140 50,155 C50,175 70,185 90,185 C110,185 140,175 140,155 L140,190 L125,190 L125,170 L105,170 L105,190 L90,190 L90,170 C80,170 70,160 70,155 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
-  <!-- Legs -->
-  <path d="M75,155 L75,190 L90,190 L90,165 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
-  <path d="M120,155 L120,190 L135,190 L135,155 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
-  <!-- Neck -->
-  <path d="M110,90 C100,110 100,150 120,155 C140,155 150,140 150,120 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M60,140 C30,130 10,140 10,160 C10,195 50,205 75,185 C95,205 125,185 115,150 C125,130 100,105 75,115 C60,100 40,115 60,140 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
+  <!-- Body & Neck integrated -->
+  <path d="M110,100 C100,120 95,145 120,155 C140,155 150,140 150,120 C150,115 145,110 140,105 C145,100 145,95 140,90 C125,90 115,95 110,100 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M70,140 C55,140 45,150 45,165 C45,185 70,195 90,195 C115,195 145,185 145,165 C145,155 135,145 120,155 C100,155 90,140 70,140 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Front -->
+  <path d="M115,165 Q115,195 125,195 Q135,195 135,165 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M95,165 Q95,195 105,195 Q115,195 115,165 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Back -->
+  <path d="M65,165 Q65,195 75,195 Q85,195 85,165 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M50,165 Q50,195 60,195 Q70,195 70,165 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
   <!-- Head -->
-  <path d="M130,90 C110,90 100,70 110,50 C120,30 160,30 175,50 C190,70 180,100 150,100 C140,105 130,100 130,90 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M130,95 C110,95 105,75 115,55 C125,35 165,35 180,55 C195,75 185,105 155,105 C145,110 135,105 130,95 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
   <!-- Ear -->
-  <path d="M125,55 C120,40 130,30 140,40 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
+  <path d="M130,60 C125,45 135,35 145,45 Z" fill="#F3B6CF" stroke="black" stroke-width="0.5"/>
   <!-- Mane front (Bangs) -->
-  <path d="M140,40 C160,20 190,40 180,70 C170,80 150,70 150,50 C150,40 145,40 140,40 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
+  <path d="M145,45 C165,25 195,45 185,75 C175,85 155,75 155,55 C155,45 150,45 145,45 Z" fill="#EE4B8B" stroke="black" stroke-width="0.5"/>
   <!-- Eye Left -->
-  <ellipse cx="145" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
-  <ellipse cx="147" cy="66" rx="3.5" ry="6" fill="#41A6D3" />
-  <circle cx="148" cy="63" r="1.5" fill="white" />
+  <ellipse cx="150" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="152" cy="71" rx="3.5" ry="6" fill="#41A6D3" />
+  <circle cx="153" cy="68" r="1.5" fill="white" />
   <!-- Eyelashes Left -->
-  <path d="M138,58 Q134,55 133,52" fill="none" stroke="black" stroke-width="0.5" />
-  <path d="M138,62 Q133,62 131,63" fill="none" stroke="black" stroke-width="0.5" />
-  <path d="M139,66 Q135,69 134,73" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M143,63 Q139,60 138,57" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M143,67 Q138,67 136,68" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M144,71 Q140,74 139,78" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Eye Right -->
-  <ellipse cx="165" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
-  <ellipse cx="163" cy="66" rx="3.5" ry="6" fill="#41A6D3" />
-  <circle cx="162" cy="63" r="1.5" fill="white" />
+  <ellipse cx="170" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="168" cy="71" rx="3.5" ry="6" fill="#41A6D3" />
+  <circle cx="167" cy="68" r="1.5" fill="white" />
   <!-- Eyelashes Right -->
-  <path d="M172,58 Q176,55 177,52" fill="none" stroke="black" stroke-width="0.5" />
-  <path d="M172,62 Q177,62 179,63" fill="none" stroke="black" stroke-width="0.5" />
-  <path d="M171,66 Q175,69 176,73" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M177,63 Q181,60 182,57" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M177,67 Q182,67 184,68" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M176,71 Q180,74 181,78" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Smile -->
-  <path d="M145,85 Q155,95 165,85" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M150,90 Q160,100 170,90" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Cutie Mark -->
-  <circle cx="85" cy="130" r="4" fill="#41A6D3" stroke="black" stroke-width="0.2"/>
-  <circle cx="100" cy="135" r="4" fill="#41A6D3" stroke="black" stroke-width="0.2"/>
-  <circle cx="92" cy="145" r="4" fill="#FDF148" stroke="black" stroke-width="0.2"/>
+  <circle cx="95" cy="160" r="4" fill="#41A6D3" stroke="black" stroke-width="0.2"/>
+  <circle cx="110" cy="165" r="4" fill="#41A6D3" stroke="black" stroke-width="0.2"/>
+  <circle cx="102" cy="175" r="4" fill="#FDF148" stroke="black" stroke-width="0.2"/>
 </svg>
