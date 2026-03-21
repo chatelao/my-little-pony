@@ -1,39 +1,46 @@
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <title>Twilight Sparkle</title>
   <!-- Mane back -->
-  <path d="M100,60 L90,40 L110,20 L150,20 L160,50 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M100,60 C90,40 100,20 120,20 C140,20 160,20 160,50 C160,60 150,70 140,65 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M110,62 C100,45 110,30 125,30 C135,30 145,30 145,50 C145,55 140,60 135,58 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
+  <path d="M105,65 C95,50 105,35 120,35 C130,35 140,35 140,55 C140,60 135,65 130,63 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
   <!-- Tail -->
-  <path d="M60,130 L40,150 L30,190 L50,190 L70,160 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
-  <path d="M65,135 L45,155 L35,195 L40,195 L55,165 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
-  <path d="M55,135 L35,155 L25,195 L30,195 L45,165 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
-  <!-- Body -->
-  <path d="M70,130 C60,130 50,140 50,155 C50,175 70,185 90,185 C110,185 140,175 140,155 L140,190 L125,190 L125,170 L105,170 L105,190 L90,190 L90,170 C80,170 70,160 70,155 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
-  <!-- Legs -->
-  <path d="M75,155 L75,190 L90,190 L90,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
-  <path d="M120,155 L120,190 L135,190 L135,155 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
-  <!-- Neck -->
-  <path d="M110,90 C100,110 100,150 120,155 C140,155 150,140 150,120 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M60,140 C40,150 20,170 20,190 C40,200 60,200 75,180 C85,160 80,140 60,140 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M65,145 C45,155 25,175 25,195 C45,205 65,205 80,185 C90,165 85,145 65,145 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
+  <path d="M55,145 C35,155 15,175 15,195 C35,205 55,205 70,185 C80,165 75,145 55,145 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
+  <!-- Body & Neck integrated -->
+  <path d="M110,100 C100,120 95,145 120,155 C140,155 150,140 150,120 C150,115 145,110 140,105 C145,100 145,95 140,90 C125,90 115,95 110,100 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M70,140 C55,140 45,150 45,165 C45,185 70,195 90,195 C115,195 145,185 145,165 C145,155 135,145 120,155 C100,155 90,140 70,140 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Front -->
+  <path d="M115,165 Q115,195 125,195 Q135,195 135,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M95,165 Q95,195 105,195 Q115,195 115,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Back -->
+  <path d="M65,165 Q65,195 75,195 Q85,195 85,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M50,165 Q50,195 60,195 Q70,195 70,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
   <!-- Head -->
-  <path d="M130,90 C110,90 100,70 110,50 C120,30 160,30 175,50 C190,70 180,100 150,100 C140,105 130,100 130,90 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M130,95 C110,95 105,75 115,55 C125,35 165,35 180,55 C195,75 185,105 155,105 C145,110 135,105 130,95 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
   <!-- Horn -->
-  <path d="M140,40 L145,15 L155,35 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M140,45 Q145,15 150,45" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
   <!-- Ear -->
-  <path d="M125,55 C120,40 130,30 140,40 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
-  <!-- Mane front (Straight with Stripes) -->
-  <path d="M140,40 L160,25 L180,30 L190,50 L170,60 L180,80 L160,90 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
-  <path d="M150,30 L170,25 L180,40 L165,55 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
-  <path d="M145,35 L165,30 L175,45 L160,60 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
+  <path d="M130,60 C125,45 135,35 145,45 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Mane front -->
+  <path d="M145,45 C160,30 185,35 190,55 C180,65 190,85 170,95 C160,95 150,85 155,55 C155,45 150,45 145,45 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M150,48 C162,35 180,40 185,55 C178,63 185,75 172,83 C165,83 158,75 160,55 C160,50 155,50 150,48 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
+  <path d="M155,51 C165,40 178,45 180,55 C175,61 180,70 174,76 C168,76 163,70 165,55 C165,52 160,52 155,51 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
   <!-- Eye Left -->
-  <ellipse cx="145" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
-  <ellipse cx="147" cy="66" rx="3.5" ry="6" fill="#662D91" />
-  <circle cx="148" cy="63" r="1.5" fill="white" />
+  <ellipse cx="150" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="152" cy="71" rx="3.5" ry="6" fill="#662D91" />
+  <circle cx="153" cy="68" r="1.5" fill="white" />
   <!-- Eye Right -->
-  <ellipse cx="165" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
-  <ellipse cx="163" cy="66" rx="3.5" ry="6" fill="#662D91" />
-  <circle cx="162" cy="63" r="1.5" fill="white" />
+  <ellipse cx="170" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="168" cy="71" rx="3.5" ry="6" fill="#662D91" />
+  <circle cx="167" cy="68" r="1.5" fill="white" />
   <!-- Smile -->
-  <path d="M145,85 Q155,95 165,85" fill="none" stroke="black" stroke-width="0.5" />
+  <path d="M150,90 Q160,100 170,90" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Cutie Mark -->
-  <path d="M90,135 L93,130 L96,135 L101,135 L97,138 L99,143 L93,140 L88,143 L90,138 L85,135 Z" fill="#EE4B8B" stroke="none" />
-  <path d="M90,135 L93,125 L96,135 L106,135 L98,140 L101,150 L93,143 L85,150 L88,140 L80,135 Z" fill="none" stroke="white" stroke-width="0.5" />
+  <path d="M90,145 L93,140 L96,145 L101,145 L97,148 L99,153 L93,150 L88,153 L90,148 L85,145 Z" fill="#EE4B8B" stroke="none" />
+  <circle cx="102" cy="142" r="1.5" fill="white" />
+  <circle cx="85" cy="148" r="1" fill="white" />
+  <circle cx="95" cy="155" r="1" fill="white" />
+  <circle cx="100" cy="150" r="1" fill="white" />
 </svg>
