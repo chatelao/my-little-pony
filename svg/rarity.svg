@@ -1,0 +1,38 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <title>Rarity</title>
+  <!-- Mane back -->
+  <path d="M100,60 C90,30 130,10 160,30 C180,45 160,80 140,80 C130,80 120,70 120,60 Z" fill="#602D8D" stroke="black" stroke-width="0.5"/>
+  <!-- Tail -->
+  <path d="M60,140 C30,140 10,160 10,185 C30,205 60,205 80,185 C95,165 85,140 60,140 Z" fill="#602D8D" stroke="black" stroke-width="0.5"/>
+  <!-- Body & Neck -->
+  <path d="M110,100 C100,120 95,145 120,155 C140,155 155,140 155,120 C155,115 150,110 145,105 C150,100 150,95 145,90 C130,90 115,95 110,100 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <path d="M70,140 C55,140 45,150 45,165 C45,185 70,195 90,195 C115,195 150,185 150,165 C150,155 140,145 120,155 C100,155 90,140 70,140 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Front -->
+  <path d="M115,165 Q115,195 125,195 Q135,195 135,165 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <path d="M95,165 Q95,195 105,195 Q115,195 115,165 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Legs Back -->
+  <path d="M65,165 Q65,195 75,195 Q85,195 85,165 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <path d="M50,165 Q50,195 60,195 Q70,195 70,165 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Head -->
+  <path d="M135,95 C115,95 110,75 120,55 C130,35 170,35 185,55 C200,75 190,105 160,105 C150,110 140,105 135,95 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Horn -->
+  <path d="M145,45 Q150,15 155,45" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Ear -->
+  <path d="M135,60 C130,45 140,35 150,45 Z" fill="#F9F9F9" stroke="black" stroke-width="0.5"/>
+  <!-- Mane front -->
+  <path d="M150,45 C165,25 195,35 195,65 C185,85 195,100 175,100 C165,100 155,90 160,60 C160,45 155,45 150,45 Z" fill="#602D8D" stroke="black" stroke-width="0.5"/>
+  <!-- Eye Left -->
+  <ellipse cx="155" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="157" cy="71" rx="3.5" ry="6" fill="#00AEEF" />
+  <circle cx="158" cy="68" r="1.5" fill="white" />
+  <!-- Eye Right -->
+  <ellipse cx="175" cy="70" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="173" cy="71" rx="3.5" ry="6" fill="#00AEEF" />
+  <circle cx="172" cy="68" r="1.5" fill="white" />
+  <!-- Smile -->
+  <path d="M155,90 Q165,100 175,90" fill="none" stroke="black" stroke-width="0.5" />
+  <!-- Cutie Mark (Diamonds) -->
+  <path d="M90,145 L95,135 L100,145 L95,155 Z" fill="#00AEEF" stroke="none" />
+  <path d="M80,155 L85,145 L90,155 L85,165 Z" fill="#00AEEF" stroke="none" />
+  <path d="M100,155 L105,145 L110,155 L105,165 Z" fill="#00AEEF" stroke="none" />
+</svg>

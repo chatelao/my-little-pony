@@ -9,7 +9,7 @@ Alle Ponies in der klassischen seitlichen Ausrichtung.
 - [x] 1. Twilight Sparkle
 - [x] 2. Rainbow Dash
 - [x] 3. Pinkie Pie
-- [ ] 4. Rarity
+- [x] 4. Rarity
 - [ ] 5. Applejack
 - [ ] 6. Fluttershy
 - [ ] 7. Princess Celestia

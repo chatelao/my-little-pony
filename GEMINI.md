@@ -9,5 +9,8 @@ Die "My Little Ponies" als "Zahlen nach Zahlen" für Kinder von 4-13 Jahre in Ve
 - /pdf/ausmalen - Alle Ponies in der klassischen seitlichen Ausrichtung ausgefärbn.
 - /pdf/zahlen - Alle Ponies in der klassischen seitlichen Ausrichtung ausgefärbn.
 
+# Workflow
+Für jedes Pony wird ZUERST die PNG Version aus den Beispielen ausgewählt oder generiert und daraus die SVG Version abgeleitet.
+
 # Planung
 - Aufgaben in ROADMAP.md mit nummerierten Checkboxes sowie Teilaufgaben falls sinnvoll.
