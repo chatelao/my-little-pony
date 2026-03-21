@@ -1,20 +1,39 @@
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <title>Twilight Sparkle</title>
   <!-- Mane back -->
-  <path d="M110,40 Q130,20 150,50 L140,80 Z" fill="#281E5D" stroke="black" stroke-width="1"/>
+  <path d="M100,60 L90,40 L110,20 L150,20 L160,50 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
   <!-- Tail -->
-  <path d="M40,120 Q10,140 30,170 Q50,150 50,120 Z" fill="#281E5D" stroke="black" stroke-width="1"/>
+  <path d="M60,130 L40,150 L30,190 L50,190 L70,160 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M65,135 L45,155 L35,195 L40,195 L55,165 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
+  <path d="M55,135 L35,155 L25,195 L30,195 L45,165 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
   <!-- Body -->
-  <path d="M60,120 Q60,60 120,60 Q160,60 160,110 Q160,150 130,150 L130,180 L110,180 L110,150 L90,150 L90,180 L70,180 L70,150 Q60,150 60,120 Z" fill="#D19FE8" stroke="black" stroke-width="1"/>
+  <path d="M70,130 C60,130 50,140 50,155 C50,175 70,185 90,185 C110,185 140,175 140,155 L140,190 L125,190 L125,170 L105,170 L105,190 L90,190 L90,170 C80,170 70,160 70,155 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Legs -->
+  <path d="M75,155 L75,190 L90,190 L90,165 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <path d="M120,155 L120,190 L135,190 L135,155 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Neck -->
+  <path d="M110,90 C100,110 100,150 120,155 C140,155 150,140 150,120 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
   <!-- Head -->
-  <path d="M120,60 Q120,20 160,20 Q200,20 190,70 Q180,100 150,90 Z" fill="#D19FE8" stroke="black" stroke-width="1"/>
+  <path d="M130,90 C110,90 100,70 110,50 C120,30 160,30 175,50 C190,70 180,100 150,100 C140,105 130,100 130,90 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Horn -->
+  <path d="M140,40 L145,15 L155,35 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
   <!-- Ear -->
-  <path d="M130,30 L140,10 L155,25 Z" fill="#D19FE8" stroke="black" stroke-width="1"/>
-  <!-- Mane front -->
-  <path d="M160,20 Q180,20 190,50 Q170,40 160,60 Z" fill="#281E5D" stroke="black" stroke-width="1"/>
-  <!-- Eye -->
-  <ellipse cx="170" cy="55" rx="8" ry="12" fill="white" stroke="black" stroke-width="1"/>
-  <ellipse cx="172" cy="55" rx="4" ry="7" fill="#662D91" />
+  <path d="M125,55 C120,40 130,30 140,40 Z" fill="#D19FE8" stroke="black" stroke-width="0.5"/>
+  <!-- Mane front (Straight with Stripes) -->
+  <path d="M140,40 L160,25 L180,30 L190,50 L170,60 L180,80 L160,90 Z" fill="#281E5D" stroke="black" stroke-width="0.5"/>
+  <path d="M150,30 L170,25 L180,40 L165,55 Z" fill="#EE4B8B" stroke="black" stroke-width="0.2"/>
+  <path d="M145,35 L165,30 L175,45 L160,60 Z" fill="#662D91" stroke="black" stroke-width="0.2"/>
+  <!-- Eye Left -->
+  <ellipse cx="145" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="147" cy="66" rx="3.5" ry="6" fill="#662D91" />
+  <circle cx="148" cy="63" r="1.5" fill="white" />
+  <!-- Eye Right -->
+  <ellipse cx="165" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="163" cy="66" rx="3.5" ry="6" fill="#662D91" />
+  <circle cx="162" cy="63" r="1.5" fill="white" />
+  <!-- Smile -->
+  <path d="M145,85 Q155,95 165,85" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Cutie Mark -->
-  <path d="M85,110 L90,100 L95,110 L105,115 L95,120 L90,130 L85,120 L75,115 Z" fill="#FF69B4" stroke="black" stroke-width="0.5"/>
+  <path d="M90,135 L93,130 L96,135 L101,135 L97,138 L99,143 L93,140 L88,143 L90,138 L85,135 Z" fill="#EE4B8B" stroke="none" />
+  <path d="M90,135 L93,125 L96,135 L106,135 L98,140 L101,150 L93,143 L85,150 L88,140 L80,135 Z" fill="none" stroke="white" stroke-width="0.5" />
 </svg>

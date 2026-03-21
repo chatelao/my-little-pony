@@ -1,20 +1,40 @@
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <title>Rainbow Dash</title>
   <!-- Mane back -->
-  <path d="M110,40 Q130,20 150,50 L140,80 Z" fill="#FF0000" stroke="black" stroke-width="1"/>
+  <path d="M110,60 L100,40 L120,30 L130,10 L150,25 L160,50 Z" fill="#FF4444" stroke="black" stroke-width="0.5"/>
   <!-- Tail -->
-  <path d="M40,120 Q10,140 30,170 Q50,150 50,120 Z" fill="#00FF00" stroke="black" stroke-width="1"/>
+  <path d="M60,130 L40,140 L20,130 L10,150 L30,170 L50,180 L70,160 Z" fill="#FF4444" stroke="black" stroke-width="0.5"/>
+  <path d="M65,135 L45,145 L25,135 L15,155 L35,175 L55,185 L75,165 Z" fill="#FFCC33" stroke="black" stroke-width="0.5"/>
+  <path d="M70,140 L50,150 L30,140 L20,160 L40,180 L60,190 L80,170 Z" fill="#33CC33" stroke="black" stroke-width="0.5"/>
+  <path d="M75,145 L55,155 L35,145 L25,165 L45,185 L65,195 L85,175 Z" fill="#3366CC" stroke="black" stroke-width="0.5"/>
   <!-- Body -->
-  <path d="M60,120 Q60,60 120,60 Q160,60 160,110 Q160,150 130,150 L130,180 L110,180 L110,150 L90,150 L90,180 L70,180 L70,150 Q60,150 60,120 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
+  <path d="M70,130 C60,130 50,140 50,155 C50,175 70,185 90,185 C110,185 140,175 140,155 L140,190 L125,190 L125,170 L105,170 L105,190 L90,190 L90,170 C80,170 70,160 70,155 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <!-- Wings -->
+  <path d="M90,110 Q100,80 120,90 Q110,100 100,110" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <path d="M95,115 Q105,85 125,95 Q115,105 105,115" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <!-- Legs -->
+  <path d="M75,155 L75,190 L90,190 L90,165 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <path d="M120,155 L120,190 L135,190 L135,155 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <!-- Neck -->
+  <path d="M110,90 C100,110 100,150 120,155 C140,155 150,140 150,120 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
   <!-- Head -->
-  <path d="M120,60 Q120,20 160,20 Q200,20 190,70 Q180,100 150,90 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
+  <path d="M130,90 C110,90 100,70 110,50 C120,30 160,30 175,50 C190,70 180,100 150,100 C140,105 130,100 130,90 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
   <!-- Ear -->
-  <path d="M130,30 L140,10 L155,25 Z" fill="#99D9EA" stroke="black" stroke-width="1"/>
-  <!-- Mane front -->
-  <path d="M160,20 Q180,20 190,50 Q170,40 160,60 Z" fill="#FFFF00" stroke="black" stroke-width="1"/>
-  <!-- Eye -->
-  <ellipse cx="170" cy="55" rx="8" ry="12" fill="white" stroke="black" stroke-width="1"/>
-  <ellipse cx="172" cy="55" rx="4" ry="7" fill="#ED1C24" />
+  <path d="M125,55 C120,40 130,30 140,40 Z" fill="#9CDCF0" stroke="black" stroke-width="0.5"/>
+  <!-- Mane front (Spiky) -->
+  <path d="M140,40 L160,20 L180,30 L190,50 L170,60 L180,70 L160,80 Z" fill="#FF4444" stroke="black" stroke-width="0.5"/>
+  <path d="M145,45 L165,25 L185,35 L195,55 L175,65 L185,75 L165,85 Z" fill="#FFCC33" stroke="black" stroke-width="0.5"/>
+  <!-- Eye Left -->
+  <ellipse cx="145" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="147" cy="66" rx="3.5" ry="6" fill="#D21171" />
+  <circle cx="148" cy="63" r="1.5" fill="white" />
+  <!-- Eye Right -->
+  <ellipse cx="165" cy="65" rx="7" ry="11" fill="white" stroke="black" stroke-width="0.5"/>
+  <ellipse cx="163" cy="66" rx="3.5" ry="6" fill="#D21171" />
+  <circle cx="162" cy="63" r="1.5" fill="white" />
+  <!-- Smile -->
+  <path d="M145,85 Q155,95 165,85" fill="none" stroke="black" stroke-width="0.5" />
   <!-- Cutie Mark -->
-  <path d="M85,110 Q90,100 95,110 T105,110" fill="white" stroke="black" stroke-width="0.5"/>
+  <path d="M85,130 Q90,120 100,125 Q110,120 115,130" fill="white" stroke="black" stroke-width="0.2"/>
+  <path d="M95,130 L100,145 L105,140 L110,155" fill="none" stroke="#FF4444" stroke-width="1.5"/>
 </svg>
